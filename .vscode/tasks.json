@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar y Ejecutar Parqueo",
+            "type": "shell",
+            "command": "swiftc Vehiculo.swift Espacio.swift TicketParqueo.swift Parqueo.swift ReporteParqueo.swift main.swift -o parqueo.exe; .\\parqueo.exe",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
